@@ -1,21 +1,14 @@
 # Color Tool (Web Component)
 
-A standalone color picker tool with:
+A standalone color utility with:
 
-- Hue, Saturation and Lightness sliders
-- HSL, RGB, HEX input fields
+- **Hue wheel** (SVG)
+- Saturation & Lightness sliders
+- HSL, RGB, HEX inputs (any one updates the rest)
 - Live preview
-- Built as a **Web Component** with **Vanilla JS**
-- Bundled with **Vite**
+- Built with **Vanilla JS** as a **Web Component**, bundled by **Vite**
 
-## Features
-
-- Select hue by clicking or dragging on the wheel
-- Adjust saturation & lightness with sliders
-- Enter color in HSL, RGB, or HEX — all fields update automatically
-- Drop `<color-tool>` anywhere in your HTML
-
-## Installation
+## Install
 
 ```bash
 npm install
